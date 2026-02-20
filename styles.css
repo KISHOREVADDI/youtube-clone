@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.icon{
+    width: 28px;
+    height: 32px;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 32px;
+    background-color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}   
+.logowrapper{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.searchwrapper{
+    display: flex;
+    gap: 16px;
+}
+.mic{
+    background: #eeeeee;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    padding: 10px;
+
+
+}
+
+.searchinputwrapper{
+    display: flex;
+    background-color: #eeeeee;
+   
+    
+    width: 650px;
+    border: 1px solid #eeeeee  ;
+    border-radius:32px;
+}
+.searchinputwrapper input{
+    border: none;
+    outline: none;
+    padding: 5px 16px;
+    width: 85%;
+
+    
+    border-radius: 32px 0 0 32px;
+    background-color: #f1f1f1;
+}
+.searchinputwrapper img{
+    margin: auto;
+   
+}
+
+.profilepic{
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+}
+.buttonswrapper{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.buttonswrapper button{
+   display: flex;
+   align-items: center;
+   gap: 10px;
+    border: none;
+    padding: 6px 20px;
+    border-radius: 32px;
+  
+    font-weight: bold;
+}
+.maincontent{
+    display: flex;
+    gap: 32px;
+}
+.sidebar{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding: 8px;
+    font-size: 12px;
+}
+.navitem{
+    margin: 30px;;
+}
+.navitem img{
+    width: 28px;
+    height: 24px;
+    
+}
